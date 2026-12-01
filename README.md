@@ -1,7 +1,7 @@
 # Arata Yamazaki Personal Dataset Project
 
 ## First Visualization
-![Goals per match vs final rank](goals_vs_rank.png)
+![Goals per match vs final rank](Goals per game vs Ranking.png)
 
 ## Analysis
 

@@ -17,9 +17,3 @@ cor.test(df$`Final League Ranking`, df$`Goals per Match`)
 
 
 ```
-
----
-title: "Visualization"
-format: html
-editor: visual
----
